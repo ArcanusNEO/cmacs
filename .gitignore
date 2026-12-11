@@ -1,0 +1,9 @@
+*
+!.git*
+!LICENSE
+!README
+!*.md
+!/doc
+!/doc/**/*
+!.clang-format
+!cmacs.h
