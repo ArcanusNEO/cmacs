@@ -1,0 +1,7 @@
+BasedOnStyle: GNU
+ForEachMacros:
+  - with$
+  - xlsfor$
+SortIncludes: Never
+WhitespaceSensitiveMacros:
+  - hasinclude$
